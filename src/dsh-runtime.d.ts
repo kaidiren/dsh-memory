@@ -12,6 +12,9 @@ declare module '@deepseek-ai/dsh-llm' {
 declare module '@deepseek-ai/dsh-session' {
   export type SessionId = string & { readonly __sessionId: unique symbol }
   export function SessionId(value: string): SessionId
+}
+
+declare module '@deepseek-ai/dsh-session-store' {
   export function foldSurface(events: readonly unknown[]): { nodes: number[] }
 }
 
